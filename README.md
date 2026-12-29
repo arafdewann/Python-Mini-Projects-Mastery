@@ -28,6 +28,63 @@ This repository contains a collection of Python mini-projects designed to enhanc
 - **School Grading System**
   This school grading system project teaches you object-oriented programming concepts, including classes, methods, and encapsulation. You'll learn how to manage student data, calculate averages, assign letter grades, and display comprehensive reports programmatically.
 
+### AI and games
+
+- **TinyBrain**  
+  A small neural network made from scratch that learns to read digits, even messy ones.
+
+- **SpamFilter**  
+  Learns from example messages, then tells you if a new one looks like spam and why.
+
+- **SnakeAI**  
+  Snake that plays by itself. You can watch it or play with the arrow keys.
+
+- **TicTacToe**  
+  Play against a computer that never loses.
+
+- **MazeSolver**  
+  Makes a random maze and finds the shortest way out.
+
+### Webmaster and IT tools
+
+- **SiteChecker**  
+  Finds broken links, missing titles, images without alt text and missing security headers on a website.
+
+- **SecretScanner**  
+  Finds passwords and API keys left in code before you push it.
+
+- **LogReader**  
+  Reads a web server log and shows top pages, broken links, busy hours and who was looking for weak spots.
+
+- **SubnetHelper**  
+  Subnet calculator with a quiz for practising networking.
+
+- **PasswordChecker**  
+  Checks how strong a password is and makes good ones.
+
+### Everyday
+
+- **ExpenseTracker**  
+  Saves what you spend in a small database, with budgets and a monthly report.
+
+## How to run them
+
+You need Python 3.10 or newer. Download the repo, open a terminal in the folder and run one:
+
+```bash
+python TinyBrain/TinyBrain.py
+python SnakeAI/SnakeAI.py
+python SiteChecker/SiteChecker.py https://example.com
+```
+
+The top of each file shows everything it can do. Only two things need an install: `pip install requests` for KanyeQuotes, and `pip install windows-curses` to watch SnakeAI on Windows.
+
+Check that everything works:
+
+```bash
+python -m unittest discover tests
+```
+
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [contributors-shield]: https://img.shields.io/github/contributors/arafdewann/Python-Mini-Projects-Mastery.svg?style=for-the-badge

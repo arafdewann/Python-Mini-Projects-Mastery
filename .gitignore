@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+expenses.db
+*.csv
+.env
+venv/
+.venv/
