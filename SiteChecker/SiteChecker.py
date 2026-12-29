@@ -146,6 +146,8 @@ def main():
     options.add_argument("--pages", type=int, default=20, help="most pages to open (default 20)")
     chosen = options.parse_args()
     url = chosen.url if "://" in chosen.url else "https://" + chosen.url
+    if not urlsplit(url).path:
+        url += "/"  # example.com and example.com/ are the same page
     report = check_site(url, max(1, chosen.pages))
     for address, found in report.items():
         print(f"\n{address}")
